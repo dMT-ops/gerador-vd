@@ -1,0 +1,22 @@
+# ==========================
+# Chaves de API (NUNCA commitar)
+# ==========================
+.env
+
+# ==========================
+# Projetos do usuario (videos, audios, transcricoes)
+# ==========================
+Projetos/
+
+# ==========================
+# Arquivos pessoais em Ultilitarios
+# ==========================
+Ultilitarios/*.mp3
+
+# ==========================
+# Windows / Sistema
+# ==========================
+Thumbs.db
+desktop.ini
+*.tmp
+~$*

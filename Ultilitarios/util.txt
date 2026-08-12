@@ -1,0 +1,10 @@
+Pipeline:
+
+powershell
+& "C:\Users\1-03769\OneDrive - Diagonal\Área de Trabalho\PROJETO\ferramentas\pipeline_projeto.ps1"
+
+
+Baixar Clipes:
+
+powershell
+& "C:\Users\1-03769\OneDrive - Diagonal\Área de Trabalho\PROJETO\ferramentas\baixar_clipes.ps1"
